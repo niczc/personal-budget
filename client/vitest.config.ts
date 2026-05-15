@@ -11,7 +11,7 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     passWithNoTests: true,
-    setupFiles: [],
+    setupFiles: ['./src/test-setup.ts'],
   },
   resolve: {
     alias: {

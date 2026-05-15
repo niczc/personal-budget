@@ -65,8 +65,9 @@ export default function TransactionForm({
       style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}
     >
       <div>
-        <label>Amount *</label>
+        <label htmlFor="amount">Amount *</label>
         <input
+          id="amount"
           type="number"
           step="0.01"
           min="0.01"
@@ -77,8 +78,9 @@ export default function TransactionForm({
         {errors.amount && <p style={errStyle}>{errors.amount}</p>}
       </div>
       <div>
-        <label>Date *</label>
+        <label htmlFor="date">Date *</label>
         <input
+          id="date"
           type="date"
           value={values.date}
           onChange={(e) => set('date', e.target.value)}
@@ -87,8 +89,9 @@ export default function TransactionForm({
         {errors.date && <p style={errStyle}>{errors.date}</p>}
       </div>
       <div>
-        <label>Description</label>
+        <label htmlFor="description">Description</label>
         <input
+          id="description"
           type="text"
           value={values.description}
           onChange={(e) => set('description', e.target.value)}
@@ -96,8 +99,9 @@ export default function TransactionForm({
         />
       </div>
       <div>
-        <label>Category *</label>
+        <label htmlFor="category">Category *</label>
         <select
+          id="category"
           value={values.category}
           onChange={(e) => set('category', e.target.value)}
           style={inputStyle}
@@ -111,8 +115,9 @@ export default function TransactionForm({
         {errors.category && <p style={errStyle}>{errors.category}</p>}
       </div>
       <div>
-        <label>Type *</label>
+        <label htmlFor="type">Type *</label>
         <select
+          id="type"
           value={values.type}
           onChange={(e) => set('type', e.target.value)}
           style={inputStyle}
