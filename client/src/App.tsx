@@ -1,12 +1,13 @@
-import { SHARED_VERSION } from '@budget/shared'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import TransactionsPage from './pages/TransactionsPage'
 
-function App() {
+export default function App() {
   return (
-    <div>
-      <h1>Personal Budget</h1>
-      <p>v{SHARED_VERSION}</p>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/transactions" element={<TransactionsPage />} />
+        <Route path="*" element={<Navigate to="/transactions" replace />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
-
-export default App

@@ -1,12 +1,5 @@
 // client/src/components/TransactionList.tsx
-interface Transaction {
-  id: number
-  amount: number
-  date: string
-  description?: string
-  category: string
-  type: 'income' | 'expense'
-}
+import { Transaction } from '../api/transactions'
 
 interface Props {
   transactions: Transaction[]
