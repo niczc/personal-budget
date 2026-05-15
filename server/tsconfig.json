@@ -7,7 +7,7 @@
     "rootDir": "src",
     "baseUrl": ".",
     "paths": {
-      "@budget/shared": ["../shared/src/index.ts"]
+      "@budget/shared": ["../shared/dist/index"]
     }
   },
   "include": ["src"],
