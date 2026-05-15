@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.specs/
+*.lock
+.agents/
+.claude/
+.cursor/
+.windsurf/
+**/*.d.ts
+**/*.d.ts.map
+**/*.js.map
+# tsc composite output alongside source (tsconfig.node.json)
+client/*.js
+server/*.js
