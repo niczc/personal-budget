@@ -1,0 +1,4 @@
+-- CreateTable
+CREATE TABLE "Health" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT
+);
