@@ -73,7 +73,11 @@ export default function TransactionModal({
     : undefined
 
   return (
-    <div style={overlayStyle} onClick={(e) => e.target === e.currentTarget && onClose()}>
+    <div
+      data-testid="modal-overlay"
+      style={overlayStyle}
+      onClick={(e) => e.target === e.currentTarget && onClose()}
+    >
       <div style={dialogStyle}>
         <div style={headerStyle}>
           <h2 style={{ margin: 0 }}>{mode === 'add' ? 'Add transaction' : 'Edit transaction'}</h2>
